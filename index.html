@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ง้อแฟนแบบน่ารักๆ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-one"></span>
+    <span class="blob blob-two"></span>
+    <span class="blob blob-three"></span>
+  </div>
+
+  <main class="page-shell simple-shell">
+    <section class="simple-card soft-card">
+      <p class="eyebrow">วันนี้คนสวยงอนอะไรรรรร</p>
+      <h1>หายงอนหน่อยน้าา</h1>
+      <p class="intro">ดีกันได้มั้ยเค้ารักเธอน้าาาา T_T</p>
+
+      <div class="choice-row" aria-label="ปุ่มเลือก">
+        <button id="yesBtn" class="choice-btn yes-btn">Yes</button>
+        <button id="noBtn" class="choice-btn no-btn">No</button>
+      </div>
+
+      <div id="happySticker" class="happy-sticker" aria-live="polite" hidden>
+        <img src="stiker/happy-happy-happy.gif" alt="สติกเกอร์ happy" />
+        <p>เย้ๆ </p>
+      </div>
+
+      <div id="sadSticker" class="sad-sticker" aria-live="polite" hidden>
+        <img src="stiker/what's-up-stickers-tawfikiya.gif" alt="สติกเกอร์เศร้า" />
+        <p>ยังงอนอยู่รึ ...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
